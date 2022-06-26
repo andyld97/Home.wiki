@@ -6,8 +6,12 @@
 But on one of my devices this issue still exists even with the ``Legacy-Flag``.
 
 ### Setup
-1. Download and extract all files
-2. Open ``Home.Service.Windows.exe`` or ``Home.Service.Legacy.exe`` and follow the instructions!
-3. Copy a link to the executable file to ``shell:startup`` (to enable autostart)
+1. Download and install the setup
+2. Follow the instructions onscreen and click "Initalize"
 
 ![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)
+
+### ``Home.Service.Legacy``
+1. Download and extract all files
+2. Open ``Home.Service.Legacy.exe`` and follow the instructions!
+3. Copy a link to the executable file to ``shell:startup`` (to enable autostart)
