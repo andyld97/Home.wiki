@@ -2,7 +2,7 @@
 
 ## Additional Information
 
-``Home.Service.Windows`` has a ``#LEGACY``-Compiler flag which replaces ``HttpClient`` with ``System.Web``-Namespaces. This is due to the fact that I had some issues with ``Windows 7 x86``-Systems with `.NET Core 6.0.x Desktop`, because ``HttpClient`` threw a ``TimeoutException`` (previously on ``.NET Framework 4.8`` everything worked fine!).
+``Home.Service.Windows`` has a ``#LEGACY``-Compiler flag which replaces ``HttpClient`` with ``System.Web``-Namespaces. This is due to the fact that I had some issues with ``Windows 7 x86``-Systems with `.NET Core 7.0.x Desktop`, because ``HttpClient`` threw a ``TimeoutException`` (previously on ``.NET Framework 4.8`` everything worked fine!).
 But on one of my devices this issue still exists even with the ``Legacy-Flag``.
 
 ### Setup
