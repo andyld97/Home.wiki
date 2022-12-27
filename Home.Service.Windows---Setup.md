@@ -11,6 +11,13 @@ But on one of my devices this issue still exists even with the ``Legacy-Flag``.
 
 ![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)
 
+For Autostart (as admin) you need to add this `.vbs`-file to `shell:startup`:
+```vbs
+Set WshShell = CreateObject("WScript.Shell" ) 
+WshShell.Run """C:\Program Files (x86)\Home.Service.Windows\Home.Service.Windows.exe""", 0 'Must quote command if it has spaces; must escape quotes
+Set WshShell = Nothing
+```
+
 ### ``Home.Service.Legacy``
 1. Download and extract all files
 2. Open ``Home.Service.Legacy.exe`` and follow the instructions!
