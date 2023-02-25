@@ -8,6 +8,7 @@ https://askubuntu.com/a/1347651/692902
 Commands/Tools used:
 - ``sudo apt install scrot``
 - ``sudo apt install sysstat``
+- ``sudo apt install curl``
 - ``lshw`` (make sure the version installed generates valid ``json``-data)
 - Ensure that both scripts ``screenshot.sh`` and ``hw.sh`` are executable (using ``chmod -x``)
 
@@ -22,13 +23,17 @@ Commands/Tools used:
   "device_group": null,
   "os": 1, /* Android = 0 | Linux = 1 | LinuxMint = 2 | LinuxUbuntu = 3 | Windows = 4-9 | Unix = 10 | Other = 11 */
   "type": 0, /* SingleBoardDevice = 0 | MiniPC = 1 | Notebook = 2 | Desktop = 3 | Server = 4 */
-  "is_signed_in": false /* should be false on first start! */
+  "is_signed_in": false, /* should be false on first start! */
+  "dotnet_path": "/usr/bin/dotnet"
 }
 ```
-2. Locate your ``dotnet`` installation (.NET Core 6.0.x and ASP.NET Core 6.0.x are both required!)
-3. Create a service file at ``/etc/systemd/system/home.service``:
+2. Locate your ``dotnet`` installation (.NET Core 7.0.x and ASP.NET Core 7.0.x are both required!)
+3. Create a service file at ``/etc/systemd/system/home.client.service``:
 
 ```
+[Unit]
+Wants=network-online.target
+After=network.target network-online.target
 Description=HomeClient Service
 
 [Service]
@@ -48,3 +53,4 @@ WantedBy=multi-user.target
 5. Start service: ``sudo systemctl start home.service``
 
 - You can also maintain the service with ``sudo service home status``!
+
