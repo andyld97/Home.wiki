@@ -9,7 +9,7 @@ Commands/Tools used:
 - ``sudo apt install scrot``
 - ``sudo apt install sysstat``
 - ``sudo apt install curl``
-- ``lshw`` (make sure the version installed generates valid ``json``-data)
+- ``sudo apt install lshw`` (make sure the version installed generates valid ``json``-data)
 - Ensure that both scripts ``screenshot.sh`` and ``hw.sh`` are executable (using ``chmod -x``)
 
 ### Setup
