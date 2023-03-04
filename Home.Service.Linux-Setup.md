@@ -9,7 +9,7 @@ Commands/Tools used:
 - ``sudo apt install scrot``
 - ``sudo apt install sysstat``
 - ``sudo apt install curl``
-- ``sudo apt install lshw`` (make sure the version installed generates valid ``json``-data)
+- ``sudo apt install lshw`` (make sure the version installed generates valid ``json``-data, otherwise it is recommended to compile it yourself!)
 - Ensure that both scripts ``screenshot.sh`` and ``hw.sh`` are executable (using ``chmod -x``)
 
 ### Setup
@@ -42,6 +42,8 @@ ExecStart=/usr/bin/dotnet /media/server/Server/andy/home.client/Home.Service.Lin
 Restart=always
 # Restart service after 10 seconds if the dotnet service crashes:
 RestartSec=10
+# Timeout to ensure that the service gets killed fast
+TimeoutStopSec=5
 SyslogIdentifier=homeclient
 User=root
 
