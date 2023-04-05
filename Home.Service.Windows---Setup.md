@@ -9,7 +9,8 @@ But on one of my devices this issue still exists even with the ``Legacy-Flag``.
 1. Download and install the setup
 2. Follow the instructions onscreen and click "Initalize"
 
-![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)
+<!--![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)-->
+![Home.Service.Windows-Screenshot](https://user-images.githubusercontent.com/10423894/230053904-735c808d-4f9f-40fb-a2a4-0e62d7daeb17.png)
 
 For Autostart (as admin) you need to add this `.vbs`-file to `shell:startup`:
 ```vbs
