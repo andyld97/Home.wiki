@@ -26,7 +26,7 @@ Commands/Tools used:
   "is_signed_in": false, /* should be false on first start! */
   "check_for_updates_on_start": true, /* Updates will only work correctly, if Home.Service.Linux is running via systemd-service! */
   "use_automatic_update_timer": false,
-  "automatic_timer_interval_hours":  24,
+  "automatic_timer_interval_hours": 24,
   "dotnet_path": "/usr/bin/dotnet"
 }
 ```
