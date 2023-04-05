@@ -18,6 +18,7 @@ Set WshShell = CreateObject("WScript.Shell" )
 WshShell.Run """C:\Program Files (x86)\Home.Service.Windows\Home.Service.Windows.exe""", 0 'Must quote command if it has spaces; must escape quotes
 Set WshShell = Nothing
 ```
+or check `Setup Autostart` in the dialog!
 
 ### ``Home.Service.Legacy``
 1. Download and extract all files
