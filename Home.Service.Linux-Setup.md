@@ -9,7 +9,16 @@ Commands/Tools used:
 - ``sudo apt install scrot``
 - ``sudo apt install sysstat``
 - ``sudo apt install curl``
-- ``sudo apt install lshw`` (make sure the version installed generates valid ``json``-data, otherwise it is recommended to compile it yourself!)
+- ``sudo apt install lshw`` 
+
+> ⚠ WARNING:
+> The version you can install on the Raspberry PI produces invalid json
+> Make sure lshw generates valid ``json``-data, otherwise it is recommended to compile it yourself:
+>
+> 1. clone repo (lshw)
+> 2. make
+> 3. make install
+
 - Ensure that both scripts ``screenshot.sh`` and ``hw.sh`` are executable (using ``chmod -x``)
 
 ### Setup
