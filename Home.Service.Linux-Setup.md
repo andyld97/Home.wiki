@@ -54,8 +54,8 @@ User=root
 WantedBy=multi-user.target
 ```
 - Make sure your pathes are correctly setuped!
-4. Enable service: ``sudo systemctl enable home.service``
-5. Start service: ``sudo systemctl start home.service``
+4. Enable service: ``sudo systemctl enable home.client.service``
+5. Start service: ``sudo systemctl start home.client.service``
 
 - You can also maintain the service with ``sudo service home status``!
 
