@@ -12,7 +12,7 @@ Commands/Tools used:
 - ``sudo apt install lshw`` 
 
 > ⚠ WARNING:
-> The version you can install on the Raspberry PI produces invalid json
+> The version you can install on the Raspberry PI produces invalid json!
 > Make sure lshw generates valid ``json``-data, otherwise it is recommended to compile it yourself:
 >
 > 1. clone repo (lshw)
