@@ -15,9 +15,9 @@ Commands/Tools used:
 > The version you can install on the Raspberry PI produces invalid json!
 > Make sure lshw generates valid ``json``-data, otherwise it is recommended to compile it yourself:
 >
-> 1. clone repo (lshw)
+> 1. `git clone https://github.com/lyonel/lshw.git`
 > 2. make
-> 3. make install
+> 3. sudo make install
 
 - Ensure that both scripts ``screenshot.sh`` and ``hw.sh`` are executable (using ``chmod -x``)
 
