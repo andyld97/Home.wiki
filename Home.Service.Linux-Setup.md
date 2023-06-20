@@ -28,11 +28,13 @@ Commands/Tools used:
   "id": null, /* Will be set automatically */
   "user": "server", /* Should not be root, but can be like pi */
   "api": "http://192.168.178.38:83",
-  "location": "Room 518",
+  "location": null,
   "device_group": null,
   "os": 1, /* Android = 0 | Linux = 1 | LinuxMint = 2 | LinuxUbuntu = 3 | Windows = 4-9 | Unix = 10 | Other = 11 */
   "type": 0, /* SingleBoardDevice = 0 | MiniPC = 1 | Notebook = 2 | Desktop = 3 | Server = 4 */
   "is_signed_in": false, /* should be false on first start! */
+  "enable_screenshots": true,
+  "enable_remote_file_access": true,
   "check_for_updates_on_start": true, /* Updates will only work correctly, if Home.Service.Linux is running via systemd-service! */
   "use_automatic_update_timer": false,
   "automatic_timer_interval_hours": 24,
