@@ -17,11 +17,11 @@
 }
 ```
 - The default configuration is already working, you don't need to modify it, if you're using the same port (localhost)
-- This configuration requires a reverse proxy (see https://docs.microsoft.com/en-US/aspnet/core/host-and-deploy/linux-nginx?view=aspnetcore-6.0)   
+- This configuration requires a reverse proxy (see https://docs.microsoft.com/en-US/aspnet/core/host-and-deploy/linux-nginx?view=aspnetcore-7.0)   
 But you can also use ``http://0.0.0.0:5250`` otherwise!
 
 ## Setup
-1. Locate your ``dotnet`` installation (.NET Core 6.0.x and ASP.NET Core 6.0.x are both required!)
+1. Locate your ``dotnet`` installation (.NET Core 7.0.x and ASP.NET Core 7.0.x are both required!)
 2. Create a service file at ``/etc/systemd/system/homeapi.service``:
 
 ```
