@@ -35,6 +35,8 @@ Commands/Tools used:
   "is_signed_in": false, /* should be false on first start! */
   "enable_screenshots": true,
   "enable_remote_file_access": true,
+  "ip": "192.168.10.50", /* only set IP and MAC if it cannot be determined by the system, otherwise you can omit both! */
+  "mac": "A1:B2:C3:D4:E5:F6",
   "check_for_updates_on_start": true, /* Updates will only work correctly, if Home.Service.Linux is running via systemd-service! */
   "use_automatic_update_timer": false,
   "automatic_timer_interval_hours": 24,
