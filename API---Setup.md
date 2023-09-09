@@ -1,5 +1,9 @@
 ## Config
 
+### Requirements
+- MSSQL-Server/Instance (you can specify the connection string) and import the schema from home-db.sql.
+- .NET Core 7.0.x and ASP.NET Core 7.0.x are both required!
+
 ### ``config.json``
 
 ```json
@@ -10,7 +14,7 @@
   "health_check_timer_interval": "00:00:05",
   "remove_inactive_gui_clients": "00:10:00",
   "remove_inactive_clients": "00:03:00",
-  "aquire_new_screenshot": "12:00:00",
+  "acquire_new_screenshot": "12:00:00",
   "remove_old_screenshots": "1.00:00:00",
   "storage_warning_percentage": 10,
   "battery_warning_percentage": 10
