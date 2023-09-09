@@ -7,7 +7,7 @@ But on one of my devices this issue still exists even with the ``Legacy-Flag``.
 
 ### Setup
 1. Download and install the setup
-2. Follow the instructions onscreen and click "Initalize"
+2. Follow the instructions onscreen and click "Initialize"
 
 <!--![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)-->
 ![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/assets/10423894/d583f406-f227-45ca-ab67-e1846ac13f31)
