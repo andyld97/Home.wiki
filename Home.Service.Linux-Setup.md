@@ -27,7 +27,7 @@ Commands/Tools used:
 {
   "id": null, /* Will be set automatically */
   "user": "server", /* Should not be root, but can be like pi */
-  "api": "http://192.168.178.38:83",
+  "api": "http://192.168.10.10:83",
   "location": null,
   "device_group": null,
   "os": 1, /* Android = 0 | Linux = 1 | LinuxMint = 2 | LinuxUbuntu = 3 | Windows = 4-9 | Unix = 10 | Other = 11 */
@@ -43,8 +43,9 @@ Commands/Tools used:
   "dotnet_path": "/usr/bin/dotnet"
 }
 ```
-2. Locate your ``dotnet`` installation (.NET Core 7.0.x and ASP.NET Core 7.0.x are both required!)
-3. Create a service file at ``/etc/systemd/system/home.client.service``:
+2. See [here](https://learn.microsoft.com/de-de/dotnet/core/install/linux) for installing `dotnet8` for your linux distro!   
+3. Locate your ``dotnet`` installation (.NET Core 8.0.x and ASP.NET Core 8.0.x are both required!)
+4. Create a service file at ``/etc/systemd/system/home.client.service``:
 
 ```
 [Unit]
