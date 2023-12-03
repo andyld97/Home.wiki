@@ -2,15 +2,14 @@
 
 ### Additional Information
 
-``Home.Service.Windows`` has a ``#LEGACY``-Compiler flag which replaces ``HttpClient`` with ``System.Web``-Namespaces. This is due to the fact that I had some issues with ``Windows 7 x86``-Systems with `.NET Core 7.0.x Desktop`, because ``HttpClient`` threw a ``TimeoutException`` (previously on ``.NET Framework 4.8`` everything worked fine!).
+``Home.Service.Windows`` has a ``#LEGACY``-Compiler flag which replaces ``HttpClient`` with ``System.Web``-Namespaces. This is due to the fact that I had some issues with ``Windows 7 x86``-Systems with `.NET Core 8.0.x Desktop`, because ``HttpClient`` threw a ``TimeoutException`` (previously on ``.NET Framework 4.8`` everything worked fine!).
 But on one of my devices this issue still exists even with the ``Legacy-Flag``.
 
 ### Setup
 1. Download and install the setup
 2. Follow the instructions onscreen and click "Initialize"
 
-<!--![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)-->
-![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/assets/10423894/d583f406-f227-45ca-ab67-e1846ac13f31)
+![Home.Service.Windows-Screenshot](https://github.com/andyld97/Home/blob/dev/Assets/screenshots/Home.Service.Windows.png)
 
 For Autostart (as admin) you need to add this `.vbs`-file to `shell:startup`:
 ```vbs
