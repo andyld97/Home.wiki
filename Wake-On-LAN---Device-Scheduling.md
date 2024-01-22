@@ -2,7 +2,7 @@
 
 WOL is a standard invented by AMD in 1995 to start computers over network via LAN. 
 Today almost every computer supports it, mostly it is required to enable it in the `BIOS/UEFI` and
-preapring the operation system for it.
+preparing the operation system for it.
 
 ## Usage in Home
 1. If you have prepared your device(s) for WOL, you can easily start them via home (right click on a device in `Home.WPF` and click `Wake up device`)
