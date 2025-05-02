@@ -2,11 +2,12 @@
 ## Home.Service.Linux - Client
 ### Additional Information
 
-To fix black screenshots with scrot on Ubuntu >= 21.10 see:
-https://askubuntu.com/a/1347651/692902
+- To fix black screenshots with scrot on Ubuntu >= 21.10 see: https://askubuntu.com/a/1347651/692902
+- To get screenshots from a `Raspberry PI`, change `display_server_protocol` to `wayland` (see `config.json`)
 
 Commands/Tools used:
 - ``sudo apt install scrot``
+- ``sudo apt install grim`` (for screenshots using Raspberry PI)
 - ``sudo apt install sysstat``
 - ``sudo apt install curl``
 - ``sudo apt install lshw`` 
@@ -33,10 +34,12 @@ Commands/Tools used:
   "os": 1, /* Android = 0 | Linux = 1 | LinuxMint = 2 | LinuxUbuntu = 3 | Windows = 4-9 | Unix = 10 | Other = 11 */
   "type": 0, /* SingleBoardDevice = 0 | MiniPC = 1 | Notebook = 2 | Desktop = 3 | Server = 4 */
   "is_signed_in": false, /* should be false on first start! */
+  "ip": null, /* Can be set if IP cannot be read */
+  "mac": null, /* Can bet set if Mac cannot be read */
   "enable_screenshots": true,
+  "x_display_index": 0,
+  "display_server_protocol": "x11", /* x11 or wayland (scrot, grim) [Used for screenshots: RPI: wayland, Ubuntu-Desktop: x11 with https://askubuntu.com/a/1347651]*/
   "enable_remote_file_access": true,
-  "ip": "192.168.10.50", /* only set IP and MAC if it cannot be determined by the system, otherwise you can omit both! */
-  "mac": "A1:B2:C3:D4:E5:F6",
   "check_for_updates_on_start": true, /* Updates will only work correctly, if Home.Service.Linux is running via systemd-service! */
   "use_automatic_update_timer": false,
   "automatic_timer_interval_hours": 24,
